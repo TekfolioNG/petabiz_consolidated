@@ -1,13 +1,13 @@
 <!-- app/components/safety/Features.vue -->
 <script setup>
-import videoIntegrationImg from '~/assets/img/badge.webp'; // TODO: replace, current image shows drone/badge imagery
+import videoIntegrationImg from '~/assets/img/command-center.webp'; // TODO: replace, current image shows drone/badge imagery
 import evidenceImg from '~/assets/img/command.webp';
 import crimeCenterImg from '~/assets/img/crime_center.webp';
 import dashboardImg from '~/assets/img/cybercrime.webp';
-import platesImg from '~/assets/img/dashcam.webp'; // TODO: replace, current image shows dashcam imagery
+import platesImg from '~/assets/img/dashboard.webp'; // TODO: replace, current image shows dashcam imagery
 import analyticsImg from '~/assets/img/driver.webp';
-import fieldConnectivityImg from '~/assets/img/drone_petabiz.webp'; // TODO: replace, current image shows body-camera imagery
 import alertsImg from '~/assets/img/gadget.webp';
+import fieldConnectivityImg from '~/assets/img/network-imagery.webp'; // TODO: replace, current image shows body-camera imagery
 import cyberImg from '~/assets/img/police.webp';
 
 const items = [
