@@ -2,7 +2,7 @@
   <section class="w-full overflow-hidden bg-white py-20 sm:py-24">
     <div class="max-w-7xl mx-auto px-6 lg:px-8">
       <h2 class="text-center text-slate-900 text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight">
-        Our OEM Partners
+        Techologies We Deploy
       </h2>
     </div>
 
@@ -41,7 +41,6 @@
 </template>
 
 <script setup>
-import airspan from '~/assets/img/airspan.png'
 import axis from '~/assets/img/axis.png'
 import bosch from '~/assets/img/bosch.png'
 import commscope from '~/assets/img/commscope.png'
@@ -51,9 +50,7 @@ import fortinet from '~/assets/img/fortinet.png'
 import groupIb from '~/assets/img/group-ib.png'
 import hitachi from '~/assets/img/hitachi.png'
 import hp from '~/assets/img/hp.png'
-import huawei from '~/assets/img/huawei.png'
 import ibm from '~/assets/img/ibm.png'
-import kaspersky from '~/assets/img/kaspersky.png'
 import microsoft from '~/assets/img/microsoft.png'
 import netapp from '~/assets/img/netapp.png'
 import oracle from '~/assets/img/oracle.png'
@@ -66,10 +63,8 @@ import vmware from '~/assets/img/vmware.png'
 const firstRow = [
   { name: 'Oracle', src: oracle },
   { name: 'Dell EMC', src: dell },
-  { name: 'Airspan', src: airspan },
   { name: 'Axis Communications', src: axis },
   { name: 'Microsoft', src: microsoft },
-  { name: 'Huawei', src: huawei },
   { name: 'HP', src: hp },
   { name: 'IBM', src: ibm },
   { name: 'Hitachi', src: hitachi }
@@ -81,7 +76,6 @@ const secondRow = [
   { name: 'VMware', src: vmware },
   { name: 'ESET', src: eset },
   { name: 'Quest', src: quest },
-  { name: 'Kaspersky', src: kaspersky },
   { name: 'NetApp', src: netapp }
 ]
 

@@ -4,12 +4,12 @@ useSeoMeta({
   title: 'Petabiz Nigeria Ltd',
   ogTitle: 'Petabiz Nigeria Ltd',
   titleTemplate: 'Petabiz Nigeria Ltd',
-  description: 'Global OEM Solutions for Enterprise Success.',
-  ogDescription: 'Global OEM Solutions for Enterprise Success',
+  description: 'Global technologies for Enterprise Success.',
+  ogDescription: 'Global technologies for Enterprise Success',
 
   twitterCard: 'summary_large_image',
   twitterTitle: 'Petabiz Nigeria Ltd',
-  twitterDescription: 'Global OEM Solutions for Enterprise Success',
+  twitterDescription: 'Globaltechnologies for Enterprise Success',
 
   ogImage: {
     url: 'https://petabiz.com/networkcables.webp',
