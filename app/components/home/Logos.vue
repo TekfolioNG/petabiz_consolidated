@@ -2,7 +2,7 @@
   <section class="w-full overflow-hidden bg-white py-20 sm:py-24">
     <div class="max-w-7xl mx-auto px-6 lg:px-8">
       <h2 class="text-center text-slate-900 text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight">
-        Techologies We Deploy
+        Technologies We Deploy
       </h2>
     </div>
 
@@ -41,8 +41,6 @@
 </template>
 
 <script setup>
-import axis from '~/assets/img/axis.png'
-import bosch from '~/assets/img/bosch.png'
 import commscope from '~/assets/img/commscope.png'
 import dell from '~/assets/img/dell.png'
 import eset from '~/assets/img/eset.png'
@@ -55,7 +53,6 @@ import microsoft from '~/assets/img/microsoft.png'
 import netapp from '~/assets/img/netapp.png'
 import oracle from '~/assets/img/oracle.png'
 import paloalto from '~/assets/img/paloalto.png'
-import pelco from '~/assets/img/pelco.png'
 import quest from '~/assets/img/quest.png'
 import vertiv from '~/assets/img/vertiv.png'
 import vmware from '~/assets/img/vmware.png'
@@ -63,11 +60,9 @@ import vmware from '~/assets/img/vmware.png'
 const firstRow = [
   { name: 'Oracle', src: oracle },
   { name: 'Dell EMC', src: dell },
-  { name: 'Axis Communications', src: axis },
   { name: 'Microsoft', src: microsoft },
   { name: 'HP', src: hp },
   { name: 'IBM', src: ibm },
-  { name: 'Hitachi', src: hitachi }
 ]
 
 const secondRow = [
@@ -76,15 +71,15 @@ const secondRow = [
   { name: 'VMware', src: vmware },
   { name: 'ESET', src: eset },
   { name: 'Quest', src: quest },
-  { name: 'NetApp', src: netapp }
+
 ]
 
 const thirdRow = [
   { name: 'CommScope', src: commscope },
-  { name: 'Bosch', src: bosch },
-  { name: 'Pelco', src: pelco },
   { name: 'Fortinet', src: fortinet },
-  { name: 'Palo Alto Networks', src: paloalto }
+  { name: 'Palo Alto Networks', src: paloalto },
+  { name: 'NetApp', src: netapp },
+  { name: 'Hitachi', src: hitachi }
 ]
 </script>
 

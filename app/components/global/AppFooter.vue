@@ -49,7 +49,7 @@ const oemPartners = [
             </h3>
             <!-- #2: font bumped xs -> sm | #3: contrast fixed slate-400 -> white -->
             <p class="text-sm text-gray-300 leading-relaxed">
-              Petabiz Nigeria is a premier technology integration partner executing mission-critical telecommunications
+              Petabiz Nigeria is a technology integration partner executing key telecommunications
               networks, digital law enforcement ecosystems, and enterprise infrastructure pipelines.
             </p>
           </div>

@@ -9,13 +9,13 @@ useSeoMeta({
 
   twitterCard: 'summary_large_image',
   twitterTitle: 'Petabiz Nigeria Ltd',
-  twitterDescription: 'Globaltechnologies for Enterprise Success',
+  twitterDescription: 'Global technologies for Enterprise Success',
 
   ogImage: {
     url: 'https://petabiz.com/networkcables.webp',
     width: 1200,
     height: 630,
-    alt: 'Petabiz Nigeria Ltd - Trsuted Tech Partner'
+    alt: 'Petabiz Nigeria Ltd - Trusted Tech Partner'
   },
   twitterImage: 'https://petabiz.com/networkcables.webp'
 })

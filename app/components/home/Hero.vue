@@ -14,7 +14,7 @@ const slides = [
   // },
   {
     headline: 'Powering Enterprise Innovation with Trusted Technology',
-    description: 'Converged infrastructure and enterprise networking; authentic technologies from Oracle, Hitachi, Dell EMC, and more.',
+    description: 'Converged infrastructure and enterprise networking, integrated and deployed with global technology leaders.',
     link: '/products',
     cta: 'Explore Our Solutions',
     image: solutionsImg

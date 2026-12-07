@@ -7,8 +7,8 @@ import trainingIcon from '~/assets/icons/microchip.svg'
 
 const pillars = [
   {
-    title: 'Authorized digital technologies',
-    description: 'Converged infrastructure and enterprise technology from Oracle, Hitachi, Dell EMC, and other global leaders.',
+    title: 'Enterprise Technology Integration',
+    description: 'Converged infrastructure and enterprise technology deployed with Oracle, Hitachi, Dell EMC, and other global technologies.',
     icon: oemIcon,
     link: '/products'
   },

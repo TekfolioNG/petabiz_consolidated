@@ -71,7 +71,7 @@ const oemPartners = [
         <!-- COLUMN 3: OEM STRATEGIC PARTNERS -->
         <div class="space-y-4">
           <h3 class="text-sm uppercase tracking-widest font-black text-gray-400">
-            Techologies We Deploy
+            Technologies We Deploy
           </h3>
           <div class="grid grid-cols-2 gap-2 text-left">
             <ul class="space-y-2 text-sm text-gray-300">

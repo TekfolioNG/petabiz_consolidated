@@ -1,14 +1,14 @@
 <!-- app/components/products/Catalog.vue -->
 <script setup>
+import externalDiskImg from '~/assets/img/externaldisk.webp'
+import iPhone2Img from '~/assets/img/iphone2.webp'
+import ipPhoneImg from '~/assets/img/ipphone.webp'
 import networkCablesImg from '~/assets/img/networkcables.webp'
 import networkEngineeringImg from '~/assets/img/networkengineering.webp'
-import ipPhoneImg from '~/assets/img/ipphone.webp'
-import iPhone2Img from '~/assets/img/iphone2.webp'
-import serverEngineerImg from '~/assets/img/serverengineer.webp'
-import externalDiskImg from '~/assets/img/externaldisk.webp'
-import routerImg from '~/assets/img/router.webp'
-import switchImg from '~/assets/img/switch.webp'
 import pcImg from '~/assets/img/personal-computer.webp'
+import routerImg from '~/assets/img/router.webp'
+import serverEngineerImg from '~/assets/img/serverengineer.webp'
+import switchImg from '~/assets/img/switch.webp'
 
 const items = [
   { type: 'text', title: 'Enterprise Servers', description: 'Scalable, high performance servers built for data intensive applications and mission critical workloads.' },
@@ -23,7 +23,7 @@ const items = [
   { type: 'image', src: switchImg, alt: 'Enterprise network switch' },
   { type: 'text', title: 'Network Security', description: 'Firewalls, threat detection, and incident response built to protect your critical systems around the clock.' },
   { type: 'image', src: externalDiskImg, alt: 'Enterprise external storage drive' },
-  { type: 'text', title: 'Fibre and RAN Network Integration', description: 'Complete fibre and RAN deployment, from FTTH rollout to enterprise network upgrades.' },
+  { type: 'text', title: 'Fibre and RAN Network Integration', description: 'Complete fibre and RAN deployment, delivered with Airspan Networks as a system integration partner.' },
   { type: 'image', src: iPhone2Img, alt: 'IP phone on an office desk' },
   { type: 'text', title: 'Unified Communications', description: 'IP phones, video conferencing, and collaboration tools that integrate seamlessly with your infrastructure.' },
   { type: 'image', src: pcImg, alt: 'Enterprise desktop workstation' },
@@ -40,28 +40,19 @@ const items = [
           Enterprise Technology, Built to Perform
         </h2>
         <p class="mt-4 text-base sm:text-lg text-slate-900">
-          A growing portfolio of enterprise technology solutions, sourced from Oracle, Hitachi, Dell EMC, and other global leaders.
+          A growing portfolio of enterprise technology solutions, sourced from Oracle, Hitachi, Dell EMC, and other
+          global leaders.
         </p>
       </div>
 
       <div class="mt-16 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
         <template v-for="item in items" :key="item.title || item.src">
-          <div
-            v-if="item.type === 'image'"
-            class="min-h-[280px] overflow-hidden rounded-2xl"
-          >
-            <img
-              :src="item.src"
-              :alt="item.alt"
-              class="h-full w-full object-cover"
-              loading="lazy"
-            >
+          <div v-if="item.type === 'image'" class="min-h-[280px] overflow-hidden rounded-2xl">
+            <img :src="item.src" :alt="item.alt" class="h-full w-full object-cover" loading="lazy">
           </div>
 
-          <div
-            v-else
-            class="flex min-h-[280px] flex-col justify-center rounded-2xl border border-slate-100 bg-white p-8 transition-all duration-300 hover:-translate-y-1 hover:border-sky-100 hover:shadow-xl hover:shadow-slate-200/60"
-          >
+          <div v-else
+            class="flex min-h-[280px] flex-col justify-center rounded-2xl border border-slate-100 bg-white p-8 transition-all duration-300 hover:-translate-y-1 hover:border-sky-100 hover:shadow-xl hover:shadow-slate-200/60">
             <h3 class="text-xl sm:text-2xl font-semibold text-slate-900">
               {{ item.title }}
             </h3>
